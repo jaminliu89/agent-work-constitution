@@ -88,10 +88,12 @@
 | 细则 | 文件 | 什么时候读 |
 |---|---|---|
 | 认知循环 | [`COGNITION.zh-CN.md`](COGNITION.zh-CN.md) | 非平凡任务开工前。五步：分解 → 盲区扫描 → 检索 → 证伪 → 回述；含知识缺口的六级检索顺序 |
+| 意图到工程 | [`INTENT-TO-ENGINEERING.zh-CN.md`](INTENT-TO-ENGINEERING.zh-CN.md) | 用户只有一个想法、要自主完成立项到交付时。八阶段 + 工件追溯 + 失败预算 + 上下文卫生 |
 | 版本纪律 | [`VERSIONING.zh-CN.md`](VERSIONING.zh-CN.md) | 要提交、推送、回滚、开 PR、打基线时。六条红线 + 能力层与证据层如何共存 |
 | 护栏分级 | [`GUARDRAILS.zh-CN.md`](GUARDRAILS.zh-CN.md) | 要新增一条规则，或判断现有规则到底有没有约束力时 |
 | 客户端接入 | [`../INSTALL.zh-CN.md`](../INSTALL.zh-CN.md) | 给某个 Agent 配全局规则时 |
 | 职责收敛 | [`../CONSOLIDATION.md`](../CONSOLIDATION.md) | 想新建一个相关仓库之前 |
+| 项目级模板 | [`../templates/AGENTS.project.zh-CN.md`](../templates/AGENTS.project.zh-CN.md) | 给单个项目建 `AGENTS.md` 时（不是全局） |
 
 **三层关系：**
 

@@ -27,10 +27,12 @@
 | [`rules/CONSTITUTION.zh-CN.md`](rules/CONSTITUTION.zh-CN.md) | 完整个人/通用 Agent 指令 |
 | [`rules/ENGINEERING.zh-CN.md`](rules/ENGINEERING.zh-CN.md) | 工程状态机、范围控制、真实验收 |
 | [`rules/COGNITION.zh-CN.md`](rules/COGNITION.zh-CN.md) | 认知循环：五步一圈 + 知识缺口六级检索顺序 |
+| [`rules/INTENT-TO-ENGINEERING.zh-CN.md`](rules/INTENT-TO-ENGINEERING.zh-CN.md) | 意图到工程：八阶段自主立项 + 工件追溯 + 失败预算 + 上下文卫生 |
 | [`rules/VERSIONING.zh-CN.md`](rules/VERSIONING.zh-CN.md) | 版本纪律：六条红线 + 能力层与证据层共存 |
 | [`rules/GUARDRAILS.zh-CN.md`](rules/GUARDRAILS.zh-CN.md) | 护栏分级：规则到底有没有约束力 |
 | [`INSTALL.zh-CN.md`](INSTALL.zh-CN.md) | 各客户端如何从本仓库取全局配置 |
 | [`CONSOLIDATION.md`](CONSOLIDATION.md) | 职责收敛表：谁管什么，不要重复建仓库 |
+| [`templates/AGENTS.project.zh-CN.md`](templates/AGENTS.project.zh-CN.md) | 项目级 AGENTS.md 模板：防御规范 + 四步工作流 |
 | [`profiles/COMPACT.zh-CN.md`](profiles/COMPACT.zh-CN.md) | 可直接复制的个人精简版 |
 | [`templates/AGENTS.md`](templates/AGENTS.md) | 项目执行规则起始模板 |
 | [`templates/MEMORY.md`](templates/MEMORY.md) | 长期项目经验起始模板 |
