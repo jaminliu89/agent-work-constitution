@@ -57,10 +57,19 @@
 
 | 仓库 | 状态 | 处置 |
 |---|---|---|
-| `agent-engineering-governance` | 空仓库，名字与本仓库重叠 | 删除，或改成一行 README 指向本仓库。**不新建第三份规则** |
+| `agent-engineering-governance` | 空仓库，名字与本仓库重叠 | **已删除（2026-11-29）**。不新建第三份规则 |
 | `agent-work-constitution` | 本仓库，V4 | 唯一规则落点 |
 | `vibeguard` / `deterministic-codex-tools` | 可执行层 | 保持独立，被本仓库引用 |
 | `skill-hub` | 能力层 | 保持独立 |
+
+## 3.1 名字相近但不是一回事
+
+| 仓库 | 管什么 | 与本仓库的关系 |
+|---|---|---|
+| `agent-work-constitution`（本仓库） | **单个 Agent 的行为规则**：该做什么、怎么想、怎么验证 | — |
+| `agent-constitution` | **多个 Agent 的协作框架**：3–10 个 Agent 异步开发同一项目怎么不打架（`ARCHITECTURE` / `CONTRACT` / `TASKS` / `VISION` / `PROGRESS`） | 互补。协作框架里的每个 Agent 各自守本仓库的规则 |
+
+两个名字都叫「constitution」，但一个管「我该怎么做」，一个管「我们怎么不打架」。**不要因为名字像就合并**，会因为职责不同而互相污染。
 
 ## 4. 新增之前的三个问题
 
