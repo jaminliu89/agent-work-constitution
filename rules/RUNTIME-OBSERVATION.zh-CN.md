@@ -1,7 +1,9 @@
-# 运行时观测：禁止盲猜 Runtime Observation V1
+# 运行时观测：禁止盲猜 Runtime Observation V1.1
 
 > 本文件是 `CONSTITUTION.zh-CN.md` 的细则之一，被其第 11 节引用。
 > 回答一个问题：**怎么判断「它现在到底是什么状态」，而不是推断。**
+>
+> v1.1 补入手机侧首选通道 mobile-mcp（结构化元素树），此前只有 adb/Frida 手工命令。
 
 ## 0 铁律
 
@@ -21,6 +23,36 @@
 | 「接口返回正常」 | 只看了 HTTP 200，没校验 body 字段 |
 
 ## 1 四条观测通道
+
+### A0 手机首选：mobile-mcp（Agent 原生，Android + iOS 共用，36 工具）
+
+**这是手机侧的第一选择，不要一上来就手敲 adb。** 它返回结构化元素树，不是让你看截图猜坐标。
+
+```bash
+mcp-server-mobile          # 全局二进制 ~/.npm-global/bin/mcp-server-mobile
+mobilecli                  # 底座，单独也可用：mobilecli devices / mobilecli apps
+```
+
+Hermes 已注册为 MCP server `mobile-mcp`（`~/.hermes/config.yaml`，command 必须是全局的 `mcp-server-mobile`，用 `npx` 会找不到 mobilecli）。18 个客户端也已写入。
+
+核心工具：
+
+| 工具 | 用途 |
+|---|---|
+| `mobile_list_available_devices` | 有哪些真机/模拟器 |
+| `mobile_list_elements_on_screen` | **结构化元素树**：`@e8 TextView text="Lutube" id="...tv_app_name" at=371,373 size=805x85` |
+| `mobile_take_screenshot` / `mobile_save_screenshot` | 视觉 |
+| `mobile_click_on_screen_at_coordinates` / `mobile_double_tap_on_screen` / `mobile_long_press_on_screen_at_coordinates` / `mobile_drag_on_screen` / `mobile_swipe_on_screen` | 手势 |
+| `mobile_type_keys` / `mobile_press_button` | 输入与硬件键 |
+| `mobile_get_foreground_app` / `mobile_launch_app` / `mobile_terminate_app` / `mobile_install_app` / `mobile_uninstall_app` / `mobile_clear_app_data` | 应用生命周期 |
+| `mobile_get_device_logs` | logcat / unified log |
+| `mobile_start_screen_recording` / `mobile_stop_screen_recording` | 录屏 |
+| `mobile_list_crashes` / `mobile_get_crash` | 崩溃报告 |
+| `mobile_batch_commands` | 一次调用串多个动作 |
+
+**判据**：能拿到 `@ref` 和 `at=x,y size=WxH` 就算拿到界面；拿不到说明布局未提交或界面在 SurfaceView/Flutter/游戏引擎里渲染，这时退回截图 + 坐标，并注明「元素树不可用」。
+
+Claude Code 里还有 `/mobile-mirror` 侧栏实时看设备；Hermes agent space 用截图，效果等价。
 
 ### A 桌面 GUI（macOS）
 
