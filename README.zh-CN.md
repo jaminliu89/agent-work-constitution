@@ -26,6 +26,11 @@
 | --- | --- |
 | [`rules/CONSTITUTION.zh-CN.md`](rules/CONSTITUTION.zh-CN.md) | 完整个人/通用 Agent 指令 |
 | [`rules/ENGINEERING.zh-CN.md`](rules/ENGINEERING.zh-CN.md) | 工程状态机、范围控制、真实验收 |
+| [`rules/COGNITION.zh-CN.md`](rules/COGNITION.zh-CN.md) | 认知循环：五步一圈 + 知识缺口六级检索顺序 |
+| [`rules/VERSIONING.zh-CN.md`](rules/VERSIONING.zh-CN.md) | 版本纪律：六条红线 + 能力层与证据层共存 |
+| [`rules/GUARDRAILS.zh-CN.md`](rules/GUARDRAILS.zh-CN.md) | 护栏分级：规则到底有没有约束力 |
+| [`INSTALL.zh-CN.md`](INSTALL.zh-CN.md) | 各客户端如何从本仓库取全局配置 |
+| [`CONSOLIDATION.md`](CONSOLIDATION.md) | 职责收敛表：谁管什么，不要重复建仓库 |
 | [`profiles/COMPACT.zh-CN.md`](profiles/COMPACT.zh-CN.md) | 可直接复制的个人精简版 |
 | [`templates/AGENTS.md`](templates/AGENTS.md) | 项目执行规则起始模板 |
 | [`templates/MEMORY.md`](templates/MEMORY.md) | 长期项目经验起始模板 |
@@ -44,6 +49,9 @@
 7. **证据分级**：已实现、已测试、已验证、已验收不混用。
 8. **主线恢复**：支线结束要返回约定的目标。
 9. **学习复利**：抽象可迁移的教训，不盲目安装和整合。
+10. **认知循环**：分解、盲区扫描、检索、证伪、回述。知识缺口按六级顺序补，不跳级。
+11. **版本纪律**：纯加法、能力级回退、PR 加本地测试、merge 后对齐、提交只含授权范围、不伪造放行。
+12. **护栏分级**：强（远端保护）/ 中（脚本 hook）/ 弱（文档一段话）。新增护栏至少做到中，做不到就注明「无机械校验」。
 
 ## 关键边界
 
